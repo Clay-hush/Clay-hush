@@ -22,7 +22,7 @@ Organizador de estudos com cadastro de disciplinas, tarefas com prazos e priorid
 
 Biblioteca digital com busca, filtros, categorias, etiquetas e favoritos. Os registros são armazenados no navegador.
 
-[Abrir aplicação](https://organizeaqui.vercel.app/)
+[Abrir aplicação](https://organizeaqui.vercel.app/) · [Ver código](https://github.com/Clay-hush/OrganizeAqui/blob/main/index.html)
 
 ## Tecnologias
 
