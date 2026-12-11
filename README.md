@@ -13,6 +13,5 @@ Estudo **Análise e Desenvolvimento de Sistemas (ADS)** e desenvolvo projetos **
 | **[Radar](https://github.com/Clay-hush/radar_filmes)** · [Ver aplicação](https://radar-filmes.vercel.app) | Catálogo de séries com busca pela API TVmaze, páginas de detalhes e uma lista de favoritos. |
 | **[Brasileirão Dashboard](https://github.com/Clay-hush/brasileirao-dashboard)** | Painel interativo do Campeonato Brasileiro Série A, feito com HTML, CSS e JavaScript. |
 | **[StudyFlow](https://github.com/Clay-hush/StudyFlow1)** | Projeto front-end em JavaScript. |
-| **[Portfólio](https://github.com/Clay-hush/-Clay-hush.github.io)** | Código-fonte do meu portfólio pessoal. |
 
 [Me encontre no LinkedIn](https://www.linkedin.com/in/clayverth-escorcio-545a61392/)
