@@ -16,7 +16,7 @@ Site responsivo para uma instituição de ensino na área da saúde, com catálo
 
 Organizador de estudos com cadastro de disciplinas, tarefas com prazos e prioridades e registro de sessões de estudo. O painel reúne o progresso por disciplina e o tempo estudado na semana.
 
-[Ver demonstração](https://studyflow1-six.vercel.app/login.html) · [Ver código](https://github.com/Clay-hush/StudyFlow1)
+[Ver demonstração](https://studyflow1-six.vercel.app/login.html)
 
 ### OrganizeAqui
 
