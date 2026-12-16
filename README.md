@@ -10,7 +10,7 @@ Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas a
 
 Site responsivo para uma instituição de ensino na área da saúde, com catálogo de cursos filtrável, formulário de interesse e acesso ao WhatsApp.
 
-[Ver site](https://outputs-neon-pi.vercel.app/) · [Ver código](https://github.com/Clay-hush/IOA-ITC/blob/main/index.html)
+[Ver site](https://outputs-neon-pi.vercel.app/) 
 
 ### StudyFlow
 
@@ -22,7 +22,7 @@ Organizador de estudos com cadastro de disciplinas, tarefas com prazos e priorid
 
 Biblioteca digital com busca, filtros, categorias, etiquetas e favoritos. Os registros são armazenados no navegador.
 
-[Abrir aplicação](https://organizeaqui.vercel.app/) · [Ver código](https://github.com/Clay-hush/OrganizeAqui/blob/main/index.html)
+[Abrir aplicação](https://organizeaqui.vercel.app/) 
 
 ## Tecnologias
 
