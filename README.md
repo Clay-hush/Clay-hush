@@ -14,19 +14,19 @@ Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas a
 
 <table width="100%">
   <tr>
-    <td width="33%" valign="top">
+    <td width="33.333%" valign="top">
       <a href="https://outputs-neon-pi.vercel.app/"><img width="250" alt="Prévia de Site IOA/ITC" src="https://image.thum.io/get/width/700/crop/675/noanimate/https://outputs-neon-pi.vercel.app/"></a>
       <h3>Site IOA/ITC</h3>
       <p>Site responsivo para uma instituição de ensino na área da saúde, com catálogo de cursos filtrável, formulário de interesse e acesso ao WhatsApp.</p>
       <a href="https://outputs-neon-pi.vercel.app/">Ver site</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="33.333%" valign="top">
       <a href="https://studyflow1-six.vercel.app/login.html"><img width="250" alt="Prévia de StudyFlow" src="https://image.thum.io/get/width/700/crop/675/noanimate/https://studyflow1-six.vercel.app/login.html"></a>
       <h3>StudyFlow</h3>
       <p>Organizador de estudos com cadastro de disciplinas, tarefas com prazos e prioridades e registro de sessões de estudo. O painel reúne o progresso por disciplina e o tempo estudado na semana.</p>
       <a href="https://studyflow1-six.vercel.app/login.html">Ver demonstração</a>
     </td>
-    <td width="34%" valign="top">
+    <td width="33.333%" valign="top">
       <a href="https://organizeaqui.vercel.app/"><img width="250" alt="Prévia de OrganizeAqui" src="https://image.thum.io/get/width/700/crop/675/noanimate/https://organizeaqui.vercel.app/"></a>
       <h3>OrganizeAqui</h3>
       <p>Biblioteca digital com busca, filtros, categorias, etiquetas e favoritos. Os registros são armazenados no navegador.</p>
