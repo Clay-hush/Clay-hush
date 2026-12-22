@@ -16,11 +16,13 @@ Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas a
   <tr>
     <td width="50%" valign="top">
       <h3>Site IOA/ITC</h3>
+      <a href="https://outputs-neon-pi.vercel.app/"><img width="350" alt="Prévia de Site IOA/ITC" src="https://image.thum.io/get/width/700/crop/675/noanimate/https://outputs-neon-pi.vercel.app/"></a>
       <p>Site responsivo para uma instituição de ensino na área da saúde, com catálogo de cursos filtrável, formulário de interesse e acesso ao WhatsApp.</p>
       <a href="https://outputs-neon-pi.vercel.app/">Ver site</a>
     </td>
     <td width="50%" valign="top">
       <h3>StudyFlow</h3>
+      <a href="https://studyflow1-six.vercel.app/login.html"><img width="350" alt="Prévia de StudyFlow" src="https://image.thum.io/get/width/700/crop/675/noanimate/https://studyflow1-six.vercel.app/login.html"></a>
       <p>Organizador de estudos com cadastro de disciplinas, tarefas com prazos e prioridades e registro de sessões de estudo. O painel reúne o progresso por disciplina e o tempo estudado na semana.</p>
       <a href="https://studyflow1-six.vercel.app/login.html">Ver demonstração</a>
     </td>
@@ -28,6 +30,7 @@ Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas a
   <tr>
     <td colspan="2">
       <h3>OrganizeAqui</h3>
+      <a href="https://organizeaqui.vercel.app/"><img width="350" alt="Prévia de OrganizeAqui" src="https://image.thum.io/get/width/700/crop/675/noanimate/https://organizeaqui.vercel.app/"></a>
       <p>Biblioteca digital com busca, filtros, categorias, etiquetas e favoritos. Os registros são armazenados no navegador.</p>
       <a href="https://organizeaqui.vercel.app/">Abrir aplicação</a>
     </td>
@@ -56,8 +59,6 @@ UX/UI e prototipação
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Clay-hush/Clay-hush/output/snake-dark.svg">
   <img alt="Cobra animada percorrendo meu gráfico de contribuições" src="https://raw.githubusercontent.com/Clay-hush/Clay-hush/output/snake.svg">
 </picture>
-
-### Estatísticas do GitHub
 
 <p>
   <img width="48%" alt="Resumo da atividade pública de Clay-hush no GitHub" src="https://github-readme-stats-fast.vercel.app/api?username=Clay-hush&amp;show_icons=true&amp;locale=pt-br&amp;theme=github_dark&amp;hide_rank=true&amp;card_width=390">
