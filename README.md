@@ -1,5 +1,7 @@
 # Clayverth Escorcio
 
+![Visitas ao perfil](https://komarev.com/ghpvc/?username=Clay-hush&label=Visitas+ao+perfil&color=0D1117&style=flat-square)
+
 **Estudante de ADS · Desenvolvedor em formação**
 
 ![Desenvolvimento front-end, Figma e estudos em IA e automação](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2600&pause=1000&color=6E8DF0&vCenter=true&width=540&height=36&lines=Desenvolvimento+front-end;Prototipa%C3%A7%C3%A3o+de+interfaces+no+Figma;Estudos+em+IA+e+automa%C3%A7%C3%A3o)
