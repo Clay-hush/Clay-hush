@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="224" viewBox="0 0 960 224" role="img" aria-labelledby="title desc">
-  <title id="title">Clayverth Escorcio | Desenvolvimento front-end</title>
+  <title id="title">Clayverth Escorcio | Desenvolvedor de software</title>
   <desc id="desc">Banner escuro com um traço azul animado abaixo do nome e do foco profissional.</desc>
   <defs>
     <linearGradient id="background" x2="100%" y2="100%">
@@ -25,7 +25,7 @@
   </g>
   <g text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
     <text x="480" y="99" fill="#f0f6fc" font-size="60" font-weight="700">Clayverth Escorcio</text>
-    <text x="480" y="144" fill="#79c0ff" font-size="28" font-weight="500">Desenvolvimento front-end</text>
+    <text x="480" y="144" fill="#79c0ff" font-size="28" font-weight="500">Desenvolvedor de software</text>
   </g>
   <g clip-path="url(#track)">
     <rect x="358" y="169" width="244" height="3" fill="#303f5f"/>
