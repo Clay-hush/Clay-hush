@@ -36,13 +36,19 @@ Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas a
 
 ## Tecnologias
 
-<table>
-  <tr>
-    <td valign="top"><strong>Desenvolvimento</strong><br>JavaScript, React, HTML e CSS</td>
-    <td valign="top"><strong>Programação e ferramentas</strong><br>Python, Git, GitHub e Vercel</td>
-    <td valign="top"><strong>Design de interfaces</strong><br>Figma, UX/UI e prototipação</td>
-  </tr>
-</table>
+### Desenvolvimento Front-end
+
+![HTML5](https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=E34F26) ![CSS](https://img.shields.io/badge/CSS-161b22?style=flat-square&logo=css&logoColor=663399) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB)
+
+### Programação e ferramentas
+
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=79B9EF) ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=F0F6FC) ![Vercel](https://img.shields.io/badge/Vercel-161b22?style=flat-square&logo=vercel&logoColor=F0F6FC)
+
+### Design de interfaces
+
+![Figma](https://img.shields.io/badge/Figma-161b22?style=flat-square&logo=figma&logoColor=F24E1E)
+
+UX/UI e prototipação
 
 ## Contribuições
 
