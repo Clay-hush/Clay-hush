@@ -1,4 +1,4 @@
-# ![Clayverth Escorcio — Desenvolvimento front-end](assets/profile-banner.svg)
+# ![Clayverth Escorcio — Desenvolvedor de software](assets/profile-banner.svg)
 
 ![Visitas ao perfil](https://komarev.com/ghpvc/?username=Clay-hush&label=Visitas+ao+perfil&color=0D1117&style=flat-square)
 
