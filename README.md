@@ -25,7 +25,7 @@ Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas a
       <a href="https://studyflow1-six.vercel.app/login.html"><img width="250" alt="Prévia de StudyFlow" src="https://image.thum.io/get/width/700/crop/900/noanimate/https://studyflow1-six.vercel.app/login.html"></a>
       <h3>StudyFlow</h3>
       <p><img alt="HTML5" src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&amp;logo=html5&amp;logoColor=E34F26"> <img alt="CSS" src="https://img.shields.io/badge/CSS-161b22?style=flat-square&amp;logo=css&amp;logoColor=A78BFA"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E"></p>
-      <p><a href="https://studyflow1-six.vercel.app/auth.js"><img alt="Ver código" src="https://img.shields.io/badge/Ver%20código-161b22?style=flat-square"></a> <a href="https://studyflow1-six.vercel.app/login.html"><img alt="Ver demonstração" src="https://img.shields.io/badge/Ver%20demonstração-161b22?style=flat-square"></a></p>
+      <p><a href="https://github.com/Clay-hush/StudyFlow"><img alt="Ver código" src="https://img.shields.io/badge/Ver%20código-161b22?style=flat-square"></a> <a href="https://studyflow1-six.vercel.app/login.html"><img alt="Ver demonstração" src="https://img.shields.io/badge/Ver%20demonstração-161b22?style=flat-square"></a></p>
       <p>Organizador de estudos com cadastro de disciplinas, tarefas com prazos e prioridades e registro de sessões de estudo. O painel reúne o progresso por disciplina e o tempo estudado na semana.</p>
     </td>
     <td width="33.333%" valign="top">
