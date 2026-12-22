@@ -18,22 +18,22 @@ Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas a
       <a href="https://outputs-neon-pi.vercel.app/"><img width="250" alt="Prévia de Site IOA/ITC" src="https://image.thum.io/get/width/700/crop/900/noanimate/https://outputs-neon-pi.vercel.app/"></a>
       <h3>Site IOA/ITC</h3>
       <p><img alt="HTML5" src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&amp;logo=html5&amp;logoColor=E34F26"> <img alt="CSS" src="https://img.shields.io/badge/CSS-161b22?style=flat-square&amp;logo=css&amp;logoColor=A78BFA"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E"></p>
+      <p><a href="https://github.com/Clay-hush/IOA-ITC"><img alt="Ver código" src="https://img.shields.io/badge/Ver%20código-161b22?style=flat-square"></a> <a href="https://outputs-neon-pi.vercel.app/"><img alt="Ver demonstração" src="https://img.shields.io/badge/Ver%20demonstração-161b22?style=flat-square"></a></p>
       <p>Site responsivo para uma instituição de ensino na área da saúde, com catálogo de cursos filtrável, formulário de interesse e acesso ao WhatsApp.</p>
-      <a href="https://outputs-neon-pi.vercel.app/">Ver site</a>
     </td>
     <td width="33.333%" valign="top">
       <a href="https://studyflow1-six.vercel.app/login.html"><img width="250" alt="Prévia de StudyFlow" src="https://image.thum.io/get/width/700/crop/900/noanimate/https://studyflow1-six.vercel.app/login.html"></a>
       <h3>StudyFlow</h3>
       <p><img alt="HTML5" src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&amp;logo=html5&amp;logoColor=E34F26"> <img alt="CSS" src="https://img.shields.io/badge/CSS-161b22?style=flat-square&amp;logo=css&amp;logoColor=A78BFA"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E"></p>
+      <p><a href="https://studyflow1-six.vercel.app/auth.js"><img alt="Ver código" src="https://img.shields.io/badge/Ver%20código-161b22?style=flat-square"></a> <a href="https://studyflow1-six.vercel.app/login.html"><img alt="Ver demonstração" src="https://img.shields.io/badge/Ver%20demonstração-161b22?style=flat-square"></a></p>
       <p>Organizador de estudos com cadastro de disciplinas, tarefas com prazos e prioridades e registro de sessões de estudo. O painel reúne o progresso por disciplina e o tempo estudado na semana.</p>
-      <a href="https://studyflow1-six.vercel.app/login.html">Ver demonstração</a>
     </td>
     <td width="33.333%" valign="top">
       <a href="https://organizeaqui.vercel.app/"><img width="250" alt="Prévia de OrganizeAqui" src="https://image.thum.io/get/width/700/crop/900/noanimate/https://organizeaqui.vercel.app/"></a>
       <h3>OrganizeAqui</h3>
       <p><img alt="HTML5" src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&amp;logo=html5&amp;logoColor=E34F26"> <img alt="CSS" src="https://img.shields.io/badge/CSS-161b22?style=flat-square&amp;logo=css&amp;logoColor=A78BFA"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E"></p>
+      <p><a href="https://github.com/Clay-hush/OrganizeAqui"><img alt="Ver código" src="https://img.shields.io/badge/Ver%20código-161b22?style=flat-square"></a> <a href="https://organizeaqui.vercel.app/"><img alt="Ver demonstração" src="https://img.shields.io/badge/Ver%20demonstração-161b22?style=flat-square"></a></p>
       <p>Biblioteca digital com busca, filtros, categorias, etiquetas e favoritos. Os registros são armazenados no navegador.</p>
-      <a href="https://organizeaqui.vercel.app/">Abrir aplicação</a>
     </td>
   </tr>
 </table>
