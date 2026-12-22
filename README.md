@@ -72,4 +72,4 @@ UX/UI e prototipação
 
 São Luís, MA
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logoColor=79c0ff)](https://www.linkedin.com/in/clayverth-escorcio-545a61392/) [![E-mail](https://img.shields.io/badge/E--mail-161b22?style=flat-square&logo=gmail&logoColor=79c0ff)](mailto:clayverthescorcio@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square)](https://www.linkedin.com/in/clayverth-escorcio-545a61392/) [![E-mail](https://img.shields.io/badge/E--mail-161b22?style=flat-square&logo=gmail&logoColor=79c0ff)](mailto:clayverthescorcio@gmail.com)
