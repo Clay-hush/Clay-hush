@@ -2,9 +2,13 @@
 
 **Estudante de ADS · Desenvolvedor em formação**
 
+![Desenvolvimento front-end, Figma e estudos em IA e automação](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2600&pause=1000&color=6E8DF0&vCenter=true&width=540&height=36&lines=Desenvolvimento+front-end;Prototipa%C3%A7%C3%A3o+de+interfaces+no+Figma;Estudos+em+IA+e+automa%C3%A7%C3%A3o)
+
 Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas antes de iniciar o desenvolvimento. Estou estudando inteligência artificial e automação para entender como aplicá-las a tarefas e processos do dia a dia.
 
 ## Projetos em destaque
+
+![Interfaces web em prática](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=1800&pause=250&color=6E8DF0&vCenter=true&repeat=false&width=375&height=28&lines=Interfaces+web+em+pr%C3%A1tica)
 
 ### Site IOA/ITC
 
