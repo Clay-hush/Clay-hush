@@ -10,29 +10,44 @@ Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas a
 
 ![Interfaces web em prática](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=1800&pause=250&color=6E8DF0&vCenter=true&repeat=false&width=375&height=28&lines=Interfaces+web+em+pr%C3%A1tica)
 
-### Site IOA/ITC
-
-Site responsivo para uma instituição de ensino na área da saúde, com catálogo de cursos filtrável, formulário de interesse e acesso ao WhatsApp.
-
-[Ver site](https://outputs-neon-pi.vercel.app/) 
-
-### StudyFlow
-
-Organizador de estudos com cadastro de disciplinas, tarefas com prazos e prioridades e registro de sessões de estudo. O painel reúne o progresso por disciplina e o tempo estudado na semana.
-
-[Ver demonstração](https://studyflow1-six.vercel.app/login.html)
-
-### OrganizeAqui
-
-Biblioteca digital com busca, filtros, categorias, etiquetas e favoritos. Os registros são armazenados no navegador.
-
-[Abrir aplicação](https://organizeaqui.vercel.app/) 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Site IOA/ITC</h3>
+      <p>Site responsivo para uma instituição de ensino na área da saúde, com catálogo de cursos filtrável, formulário de interesse e acesso ao WhatsApp.</p>
+      <a href="https://outputs-neon-pi.vercel.app/">Ver site</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>StudyFlow</h3>
+      <p>Organizador de estudos com cadastro de disciplinas, tarefas com prazos e prioridades e registro de sessões de estudo. O painel reúne o progresso por disciplina e o tempo estudado na semana.</p>
+      <a href="https://studyflow1-six.vercel.app/login.html">Ver demonstração</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <h3>OrganizeAqui</h3>
+      <p>Biblioteca digital com busca, filtros, categorias, etiquetas e favoritos. Os registros são armazenados no navegador.</p>
+      <a href="https://organizeaqui.vercel.app/">Abrir aplicação</a>
+    </td>
+  </tr>
+</table>
 
 ## Tecnologias
 
-- **Desenvolvimento:** JavaScript, React, HTML e CSS
-- **Programação e ferramentas:** Python, Git, GitHub e Vercel
-- **Design de interfaces:** Figma, UX/UI e prototipação
+<table>
+  <tr>
+    <td valign="top"><strong>Desenvolvimento</strong><br>JavaScript, React, HTML e CSS</td>
+    <td valign="top"><strong>Programação e ferramentas</strong><br>Python, Git, GitHub e Vercel</td>
+    <td valign="top"><strong>Design de interfaces</strong><br>Figma, UX/UI e prototipação</td>
+  </tr>
+</table>
+
+## Contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Clay-hush/Clay-hush/output/snake-dark.svg">
+  <img alt="Cobra animada percorrendo meu gráfico de contribuições" src="https://raw.githubusercontent.com/Clay-hush/Clay-hush/output/snake.svg">
+</picture>
 
 ## Contato
 
