@@ -1,4 +1,4 @@
-# ![Clayverth Escorcio — Desenvolvedor de software](assets/profile-banner.svg)
+# ![Clayverth Escorcio — Desenvolvedor de software](https://raw.githubusercontent.com/Clay-hush/Clay-hush/main/assets/profile-banner.svg?v=software)
 
 ![Visitas ao perfil](https://komarev.com/ghpvc/?username=Clay-hush&label=Visitas+ao+perfil&color=0D1117&style=flat-square)
 
@@ -70,4 +70,6 @@ UX/UI e prototipação
 
 ## Contato
 
-São Luís, MA · [LinkedIn](https://www.linkedin.com/in/clayverth-escorcio-545a61392/) · [E-mail](mailto:clayverthescorcio@gmail.com)
+São Luís, MA
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logoColor=79c0ff)](https://www.linkedin.com/in/clayverth-escorcio-545a61392/) [![E-mail](https://img.shields.io/badge/E--mail-161b22?style=flat-square&logo=gmail&logoColor=79c0ff)](mailto:clayverthescorcio@gmail.com)
