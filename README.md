@@ -49,6 +49,13 @@ Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas a
   <img alt="Cobra animada percorrendo meu gráfico de contribuições" src="https://raw.githubusercontent.com/Clay-hush/Clay-hush/output/snake.svg">
 </picture>
 
+### Estatísticas do GitHub
+
+<p>
+  <img width="48%" alt="Resumo da atividade pública de Clay-hush no GitHub" src="https://github-readme-stats-fast.vercel.app/api?username=Clay-hush&amp;show_icons=true&amp;locale=pt-br&amp;theme=github_dark&amp;hide_rank=true&amp;card_width=390">
+  <img width="48%" alt="Linguagens mais usadas nos repositórios públicos de Clay-hush" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Clay-hush&amp;layout=compact&amp;langs_count=6&amp;locale=pt-br&amp;theme=github_dark&amp;card_width=390">
+</p>
+
 ## Contato
 
 São Luís, MA · [LinkedIn](https://www.linkedin.com/in/clayverth-escorcio-545a61392/) · [E-mail](mailto:clayverthescorcio@gmail.com)
