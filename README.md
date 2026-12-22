@@ -12,35 +12,35 @@ Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas a
 
 <table width="100%">
   <tr>
-    <td width="50%" align="center" valign="top">
-      <p align="center"><a href="https://outputs-neon-pi.vercel.app/"><img width="380" alt="Prévia de Site IOA/ITC" src="https://image.thum.io/get/width/700/crop/900/noanimate/https://outputs-neon-pi.vercel.app/"></a></p>
+    <td width="405" align="center" valign="top">
+      <p align="center"><a href="https://outputs-neon-pi.vercel.app/"><img width="328" alt="Prévia de Site IOA/ITC" src="https://image.thum.io/get/width/700/crop/900/noanimate/https://outputs-neon-pi.vercel.app/"></a></p>
       <h3 align="center">Site IOA/ITC</h3>
       <p align="center"><img alt="HTML5" src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&amp;logo=html5&amp;logoColor=E34F26"> <img alt="CSS" src="https://img.shields.io/badge/CSS-161b22?style=flat-square&amp;logo=css&amp;logoColor=A78BFA"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E"></p>
       <p align="center"><a href="https://github.com/Clay-hush/IOA-ITC"><img alt="Ver código" src="https://img.shields.io/badge/Ver%20c%C3%B3digo-161b22?style=flat-square"></a> <a href="https://outputs-neon-pi.vercel.app/"><img alt="Ver demonstração" src="https://img.shields.io/badge/Ver%20demonstra%C3%A7%C3%A3o-161b22?style=flat-square"></a></p>
-      <p align="center">Cursos de saúde com busca e filtros.</p>
+      <p align="center">Site institucional com catálogo de cursos da área da saúde, filtros de busca, informações sobre professores e formulário de interesse.</p>
     </td>
-    <td width="50%" align="center" valign="top">
-      <p align="center"><a href="https://studyflow1-six.vercel.app/login.html"><img width="380" alt="Prévia de StudyFlow" src="https://image.thum.io/get/width/700/crop/900/noanimate/https://studyflow1-six.vercel.app/login.html"></a></p>
+    <td width="405" align="center" valign="top">
+      <p align="center"><a href="https://studyflow1-six.vercel.app/login.html"><img width="328" alt="Prévia de StudyFlow" src="https://image.thum.io/get/width/700/crop/900/noanimate/https://studyflow1-six.vercel.app/login.html"></a></p>
       <h3 align="center">StudyFlow</h3>
       <p align="center"><img alt="HTML5" src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&amp;logo=html5&amp;logoColor=E34F26"> <img alt="CSS" src="https://img.shields.io/badge/CSS-161b22?style=flat-square&amp;logo=css&amp;logoColor=A78BFA"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E"></p>
       <p align="center"><a href="https://github.com/Clay-hush/StudyFlow"><img alt="Ver código" src="https://img.shields.io/badge/Ver%20c%C3%B3digo-161b22?style=flat-square"></a> <a href="https://studyflow1-six.vercel.app/login.html"><img alt="Ver demonstração" src="https://img.shields.io/badge/Ver%20demonstra%C3%A7%C3%A3o-161b22?style=flat-square"></a></p>
-      <p align="center">Disciplinas, tarefas e sessões de estudo.</p>
+      <p align="center">Organizador de estudos para cadastrar disciplinas, priorizar tarefas e registrar sessões. O painel mostra o progresso e o tempo de estudo na semana.</p>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <p align="center"><a href="https://organizeaqui.vercel.app/"><img width="380" alt="Prévia de OrganizeAqui" src="https://image.thum.io/get/width/700/crop/900/noanimate/https://organizeaqui.vercel.app/"></a></p>
+    <td width="405" align="center" valign="top">
+      <p align="center"><a href="https://organizeaqui.vercel.app/"><img width="328" alt="Prévia de OrganizeAqui" src="https://image.thum.io/get/width/700/crop/900/noanimate/https://organizeaqui.vercel.app/"></a></p>
       <h3 align="center">OrganizeAqui</h3>
       <p align="center"><img alt="HTML5" src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&amp;logo=html5&amp;logoColor=E34F26"> <img alt="CSS" src="https://img.shields.io/badge/CSS-161b22?style=flat-square&amp;logo=css&amp;logoColor=A78BFA"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E"></p>
       <p align="center"><a href="https://github.com/Clay-hush/OrganizeAqui"><img alt="Ver código" src="https://img.shields.io/badge/Ver%20c%C3%B3digo-161b22?style=flat-square"></a> <a href="https://organizeaqui.vercel.app/"><img alt="Ver demonstração" src="https://img.shields.io/badge/Ver%20demonstra%C3%A7%C3%A3o-161b22?style=flat-square"></a></p>
-      <p align="center">Biblioteca digital com busca e favoritos.</p>
+      <p align="center">Biblioteca digital para organizar documentos por categoria, projeto, pasta e etiqueta. Inclui busca, filtros, ordenação e favoritos.</p>
     </td>
-    <td width="50%" align="center" valign="top">
-      <p align="center"><a href="https://clay-hush.github.io/Portfolio/"><img width="380" alt="Prévia de Portfolio" src="assets/portfolio-card-preview.svg"></a></p>
+    <td width="405" align="center" valign="top">
+      <p align="center"><a href="https://clay-hush.github.io/Portfolio/"><img width="328" alt="Prévia de Portfolio" src="assets/portfolio-card-preview.svg"></a></p>
       <h3 align="center">Portfolio</h3>
       <p align="center"><img alt="HTML5" src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&amp;logo=html5&amp;logoColor=E34F26"> <img alt="CSS" src="https://img.shields.io/badge/CSS-161b22?style=flat-square&amp;logo=css&amp;logoColor=A78BFA"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E"> <img alt="GitHub Pages" src="https://img.shields.io/badge/Pages-161b22?style=flat-square&amp;logo=github&amp;logoColor=F0F6FC"></p>
       <p align="center"><a href="https://github.com/Clay-hush/Portfolio"><img alt="Ver código" src="https://img.shields.io/badge/Ver%20c%C3%B3digo-161b22?style=flat-square"></a> <a href="https://clay-hush.github.io/Portfolio/"><img alt="Ver portfólio" src="https://img.shields.io/badge/Ver%20portf%C3%B3lio-161b22?style=flat-square"></a></p>
-      <p align="center">Projetos, habilidades e links de contato.</p>
+      <p align="center">Portfólio pessoal que reúne minha trajetória, habilidades e projetos web, com acesso ao código, às demonstrações e aos canais de contato.</p>
     </td>
   </tr>
 </table>
