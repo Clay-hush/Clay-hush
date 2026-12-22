@@ -10,9 +10,7 @@ Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas a
 
 ## Projetos em destaque
 
-<p align="center">
-  <a href="https://clay-hush.github.io/Portfolio/#projetos"><img alt="Ver projetos no portfólio" src="https://img.shields.io/badge/Ver%20projetos%20no%20portf%C3%B3lio-161b22?style=for-the-badge"></a>
-</p>
+[![Ver projetos no portfólio](https://img.shields.io/badge/Ver%20projetos%20no%20portf%C3%B3lio-161b22?style=for-the-badge)](https://clay-hush.github.io/Portfolio/#projetos)
 
 ## Tecnologias
 
