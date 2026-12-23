@@ -11,7 +11,8 @@ Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas a
 ## Projetos em destaque
 
 <table width="100%">
-  <tr>
+  <tbody>
+<tr>
     <td width="405" align="left" valign="top">
       <p align="left"><a href="https://outputs-neon-pi.vercel.app/"><img width="296" alt="Prévia de Site IOA/ITC" src="assets/ioa-itc-card.svg"></a><br><strong>Site IOA/ITC</strong><br><img alt="HTML5" src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&amp;logo=html5&amp;logoColor=E34F26"> <img alt="CSS" src="https://img.shields.io/badge/CSS-161b22?style=flat-square&amp;logo=css&amp;logoColor=A78BFA"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E"><br><a href="https://github.com/Clay-hush/IOA-ITC"><img alt="Ver código" src="https://img.shields.io/badge/Ver%20c%C3%B3digo-161b22?style=flat-square"></a> <a href="https://outputs-neon-pi.vercel.app/"><img alt="Ver demonstração" src="https://img.shields.io/badge/Ver%20demonstra%C3%A7%C3%A3o-161b22?style=flat-square"></a></p>
       <p align="left">Site institucional com catálogo de cursos na área da saúde, busca e filtros. Reúne informações sobre docentes e um formulário.</p>
@@ -21,7 +22,9 @@ Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas a
       <p align="left">Organize disciplinas e priorize tarefas. Registre sessões de estudo e acompanhe o progresso e o tempo estudado na semana.</p>
     </td>
   </tr>
-  <tr>
+</tbody>
+  <tbody>
+<tr>
     <td width="405" align="left" valign="top">
       <p align="left"><a href="https://organizeaqui.vercel.app/"><img width="296" alt="Prévia de OrganizeAqui" src="assets/organizeaqui-card.svg"></a><br><strong>OrganizeAqui</strong><br><img alt="HTML5" src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&amp;logo=html5&amp;logoColor=E34F26"> <img alt="CSS" src="https://img.shields.io/badge/CSS-161b22?style=flat-square&amp;logo=css&amp;logoColor=A78BFA"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E"><br><a href="https://github.com/Clay-hush/OrganizeAqui"><img alt="Ver código" src="https://img.shields.io/badge/Ver%20c%C3%B3digo-161b22?style=flat-square"></a> <a href="https://organizeaqui.vercel.app/"><img alt="Ver demonstração" src="https://img.shields.io/badge/Ver%20demonstra%C3%A7%C3%A3o-161b22?style=flat-square"></a></p>
       <p align="left">Biblioteca digital para organizar documentos por categoria, projeto, pasta e etiqueta. Inclui busca, filtros, ordenação e favoritos.</p>
@@ -31,6 +34,7 @@ Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas a
       <p align="left">Portfólio pessoal com trajetória, habilidades e projetos web. Reúne links para o código, as demonstrações e os canais de contato.</p>
     </td>
   </tr>
+</tbody>
 </table>
 
 ## Tecnologias
