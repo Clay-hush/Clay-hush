@@ -18,7 +18,7 @@ Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas a
 
 <p align="left"><a href="https://github.com/Clay-hush/IOA-ITC"><img alt="Ver código" src="https://img.shields.io/badge/Ver%20c%C3%B3digo-161b22?style=flat-square"></a> <a href="https://outputs-neon-pi.vercel.app/"><img alt="Ver demonstração" src="https://img.shields.io/badge/Ver%20demonstra%C3%A7%C3%A3o-161b22?style=flat-square"></a></p>
 
-<p align="left">Site institucional com catálogo de cursos<br>na área da saúde, busca e filtros. Reúne<br>informações sobre docentes e um formulário.</p>
+<p align="left">Site institucional com catálogo de cursos na área da saúde, busca e filtros. Reúne informações sobre docentes e um formulário.</p>
 
 <p align="left"><a href="https://studyflow1-six.vercel.app/login.html"><img width="328" alt="Prévia de StudyFlow" src="https://image.thum.io/get/width/700/crop/900/noanimate/https://studyflow1-six.vercel.app/login.html"></a></p>
 
@@ -28,7 +28,7 @@ Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas a
 
 <p align="left"><a href="https://github.com/Clay-hush/StudyFlow"><img alt="Ver código" src="https://img.shields.io/badge/Ver%20c%C3%B3digo-161b22?style=flat-square"></a> <a href="https://studyflow1-six.vercel.app/login.html"><img alt="Ver demonstração" src="https://img.shields.io/badge/Ver%20demonstra%C3%A7%C3%A3o-161b22?style=flat-square"></a></p>
 
-<p align="left">Organize disciplinas e priorize tarefas.<br>Registre sessões de estudo e acompanhe<br>o progresso e o tempo estudado na semana.</p>
+<p align="left">Organize disciplinas e priorize tarefas. Registre sessões de estudo e acompanhe o progresso e o tempo estudado na semana.</p>
 
 <p align="left"><a href="https://organizeaqui.vercel.app/"><img width="328" alt="Prévia de OrganizeAqui" src="https://image.thum.io/get/width/700/crop/900/noanimate/https://organizeaqui.vercel.app/"></a></p>
 
@@ -38,7 +38,7 @@ Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas a
 
 <p align="left"><a href="https://github.com/Clay-hush/OrganizeAqui"><img alt="Ver código" src="https://img.shields.io/badge/Ver%20c%C3%B3digo-161b22?style=flat-square"></a> <a href="https://organizeaqui.vercel.app/"><img alt="Ver demonstração" src="https://img.shields.io/badge/Ver%20demonstra%C3%A7%C3%A3o-161b22?style=flat-square"></a></p>
 
-<p align="left">Biblioteca digital para organizar documentos<br>por categoria, projeto, pasta e etiqueta.<br>Inclui busca, filtros, ordenação e favoritos.</p>
+<p align="left">Biblioteca digital para organizar documentos por categoria, projeto, pasta e etiqueta. Inclui busca, filtros, ordenação e favoritos.</p>
 
 <p align="left"><a href="https://clay-hush.github.io/Portfolio/"><img width="328" alt="Prévia de Portfolio" src="assets/portfolio-card-preview.svg"></a></p>
 
@@ -48,7 +48,7 @@ Desenvolvo aplicações web com JavaScript e uso o Figma para prototipar telas a
 
 <p align="left"><a href="https://github.com/Clay-hush/Portfolio"><img alt="Ver código" src="https://img.shields.io/badge/Ver%20c%C3%B3digo-161b22?style=flat-square"></a> <a href="https://clay-hush.github.io/Portfolio/"><img alt="Ver portfólio" src="https://img.shields.io/badge/Ver%20portf%C3%B3lio-161b22?style=flat-square"></a></p>
 
-<p align="left">Portfólio pessoal com trajetória, habilidades<br>e projetos web. Reúne links para o código,<br>as demonstrações e os canais de contato.</p>
+<p align="left">Portfólio pessoal com trajetória, habilidades e projetos web. Reúne links para o código, as demonstrações e os canais de contato.</p>
 
 ## Tecnologias
 
